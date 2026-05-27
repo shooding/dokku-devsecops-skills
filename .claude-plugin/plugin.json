@@ -5,6 +5,8 @@
   "author": {
     "name": "shooding"
   },
+  "homepage": "https://github.com/shooding/dokku-devsecops-skills",
+  "repository": "https://github.com/shooding/dokku-devsecops-skills",
   "license": "MIT",
   "skills": "./skills"
 }

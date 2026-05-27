@@ -1,7 +1,8 @@
 {
   "name": "dokku-devsecops-skills",
   "owner": {
-    "name": "shooding"
+    "name": "shooding",
+    "url": "https://github.com/shooding"
   },
   "metadata": {
     "description": "DevSecOps skill set for operating Dokku 0.37.x PaaS servers, with the Dockerfile builder favored.",
