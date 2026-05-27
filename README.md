@@ -28,7 +28,7 @@ A project-independent set of [Claude Code](https://docs.claude.com/en/docs/claud
 **As individual skills (simplest):**
 
 ```bash
-cp -r skills/* ~/.claude/skills/
+cp -r plugins/dokku-devsecops-skills/skills/* ~/.claude/skills/
 ```
 
 **As a Claude Code plugin marketplace** (this repo ships a `.claude-plugin/marketplace.json`):
