@@ -1,0 +1,20 @@
+{
+  "name": "dokku-devsecops-skills",
+  "owner": {
+    "name": "shooding"
+  },
+  "metadata": {
+    "description": "DevSecOps skill set for operating Dokku 0.37.x PaaS servers, with the Dockerfile builder favored.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "dokku-devsecops-skills",
+      "source": ".",
+      "description": "Deployment, config/secret management, fleet audits, ports/domains/TLS, resource limits, logs/events, security hardening, and backup/restore skills for Dokku 0.37.x. Read-only checks by default; mutations always confirmed.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "devops"
+    }
+  ]
+}

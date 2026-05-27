@@ -31,7 +31,14 @@ A project-independent set of [Claude Code](https://docs.claude.com/en/docs/claud
 cp -r skills/* ~/.claude/skills/
 ```
 
-**As a Claude Code plugin:** publish this repository, then add it as a plugin marketplace in Claude Code and enable the `dokku-devsecops-skills` plugin. (See the Claude Code plugin/marketplace docs for the exact commands for your version.)
+**As a Claude Code plugin marketplace** (this repo ships a `.claude-plugin/marketplace.json`):
+
+```
+/plugin marketplace add <your-github-username>/dokku-devsecops-skills
+/plugin install dokku-devsecops-skills@dokku-devsecops-skills
+```
+
+The first command registers this repo as a marketplace; the second installs the plugin (`<plugin-name>@<marketplace-name>`). Both names are `dokku-devsecops-skills` for this single-plugin repo.
 
 ## Conventions used by every skill
 
